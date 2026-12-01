@@ -3,13 +3,17 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>My Advent of AI Slop entry</title>
-    <meta name="description" content="Made for Advent of AI Slop, December 2026." />
+    <title>Living fishtank</title>
+    <meta name="description" content="A voxel aquarium: blocky fish that school, eat what you drop and bolt when you tap them." />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="My Advent of AI Slop entry" />
-    <meta property="og:description" content="Made for Advent of AI Slop, December 2026." />
+    <meta property="og:title" content="Living fishtank" />
+    <meta property="og:description" content="A voxel aquarium: blocky fish that school, eat what you drop and bolt when you tap them." />
     <meta property="og:url" content="%VITE_SITE_URL%/" />
     <meta property="og:image" content="%VITE_SITE_URL%/preview.png" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Cpath fill='%23f47a1c' d='M0 2h1v4H0zM1 3h1v2H1zM2 2h5v4H2zM3 1h3v6H3zM7 3h1v2H7z'/%3E%3Cpath fill='%23fff' d='M4 1h1v6H4z'/%3E%3Cpath d='M6 3h1v1H6z'/%3E%3C/svg%3E"
+    />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="module" src="./src/badge.ts"></script>
     <script type="module" src="./src/main.ts"></script>
@@ -18,5 +22,16 @@
     <!-- day: the day of December this was made for, 1 to 24. -->
     <advent-badge day="1"></advent-badge>
     <main id="app"></main>
+    <div id="hud">
+      <div>
+        <h1>Living fishtank</h1>
+        <p>Tap water to feed, a fish to spook it, the chest to open it. Drag to look around.</p>
+        <p id="status"></p>
+      </div>
+      <div id="buttons">
+        <button id="add" type="button">+ Fish</button>
+        <button id="night" type="button">Night</button>
+      </div>
+    </div>
   </body>
 </html>
